@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1,Русское радио
+https://rusradio.hostingradio.ru/rusradio128.mp3
+#EXTINF:-1,Top 100 Love радио
+https://stream.pcradio.ru/top_100_love-med
+#EXTINF:-1,Top 50 Россия
+https://stream.pcradio.ru/top_50_russia-med
+#EXTINF:-1,Дорожное радио
+http://dorognoe.hostingradio.ru:8000/radio
+#EXTINF:-1,Золотой граммофон
+https://rr-zolotoigrammofon.hostingradio.ru/zolotoigrammofon96.aacp
+#EXTINF:-1,Хит FM
+https://hitfm.hostingradio.ru/hitfm128.mp3
+#EXTINF:-1,Радио патриот
+http://radio.mixto.ru:8001/patriot
+#EXTINF:-1,Вести FM
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
+#EXTINF:-1,Комсомольская правда
+http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
+#EXTINF:-1,161FM Radio
+http://stream.161fm.ru:8000/256
+#EXTINF:-1,DFM Deep
+https://dfm-dfmdeep.hostingradio.ru/dfmdeep96.aacp
+#EXTINF:-1,Best FM
+http://nashe1.hostingradio.ru/best-128.mp3
+#EXTINF:-1,Анекдоты
+http://ic6.101.ru:8000/stream/trust/mp3/128/20?7bc6
+#EXTINF:-1,Радио Шансон
+http://chanson.hostingradio.ru:8041/chanson128.mp3
+#EXTINF:-1,Radio Monte Carlo
+https://montecarlo.hostingradio.ru/montecarlo96.aacp
+#EXTINF:-1,Monte-Carlo Nights
+https://mc-mcnight.hostingradio.ru/mcnight96.aacp
+#EXTINF:-1,Monte-Carlo Sweet
+https://mc-mcsweet.hostingradio.ru/mcsweet96.aacp
+#EXTINF:-1,1.FM Country One
+http://strm112.1.fm/country_mobile_mp3
+#EXTINF:-1,1.FM Classic Country
+http://strm112.1.fm/ccountry_mobile_mp3
